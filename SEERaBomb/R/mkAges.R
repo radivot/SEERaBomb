@@ -42,7 +42,7 @@ mkAges<-function(mrtHome="~/data/mrt",country="USA"){
     Ages[[sex]]=A
   }
   # save(Ages,file=file.path(mrtHome,paste0("Ages",country,".RData")))
-  save(Ages,file=file.path(mrtHome,paste0("Ages.RData")))
+  save(Ages,file=file.path(mrtHome,paste0("Ages75.RData")))
   
 }
  
